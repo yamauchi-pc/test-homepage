@@ -5,466 +5,516 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- 検索エンジンに載せない設定。検索に出したくなったらこの行を削除 -->
   <meta name="robots" content="noindex">
-  <title>【名前】 | Portfolio</title>
-  <meta name="description" content="【名前】のポートフォリオサイト。プロフィール、スキル、制作実績、経歴を紹介しています。">
-  <meta property="og:title" content="【名前】 | Portfolio">
-  <meta property="og:description" content="【名前】のポートフォリオサイト。">
+  <title>【名前】 | Profile</title>
+  <meta name="description" content="【名前】のプロフィールサイト。">
+  <meta property="og:title" content="【名前】 | Profile">
+  <meta property="og:description" content="【名前】のプロフィールサイト。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yamauchi-pc.github.io/test-homepage/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231f3a5f'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23f2b134' font-family='sans-serif' font-weight='bold'>P</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%23ab0000'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>P</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #1f3a5f;
-      --navy-light: #3d6a9e;
-      --accent: #f2b134;
-      --bg: #f7f5f0;
-      --text: #2b2b2b;
-      --muted: #6b7280;
-      --card: #fff;
-      --radius: 10px;
-      --shadow: 0 2px 10px rgba(0,0,0,0.07);
+      --red: #ab0000;
+      --rose: #b27676;
+      --pink: #e0cece;
+      --brown: #5a2f2b;
+      --gray: #f5f5f5;
+      --text: #333;
+      --muted: #7a8084;
+      --en: "Lato", sans-serif;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
     body {
-      font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      font-family: "Lato", "Noto Sans JP", "游ゴシック体", YuGothic, "Yu Gothic Medium", sans-serif;
       color: var(--text);
-      background: var(--bg);
-      line-height: 1.8;
+      background: #fff;
+      line-height: 2;
+      letter-spacing: 0.05em;
     }
-    a { color: var(--navy-light); }
+    a { color: var(--red); }
     img { max-width: 100%; display: block; }
+    ul { list-style: none; }
 
     /* ===== Header ===== */
     header {
       position: sticky; top: 0; z-index: 100;
-      background: var(--navy);
-      color: #fff;
-      padding: 0.9rem 2rem;
-      display: flex; justify-content: space-between; align-items: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--gray);
+      padding: 0.8rem 2.5rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
     }
-    header .logo { font-size: 1.2rem; font-weight: bold; color: #fff; text-decoration: none; letter-spacing: 0.05em; }
-    header .logo span { color: var(--accent); }
+    .logo { text-decoration: none; color: var(--red); line-height: 1.3; }
+    .logo small { display: block; font-size: 0.72rem; color: var(--rose); letter-spacing: 0.15em; }
+    .logo strong { font-size: 1.35rem; letter-spacing: 0.12em; }
+    .header-right { display: flex; align-items: center; gap: 1.8rem; }
     nav { display: flex; gap: 1.6rem; }
-    nav a { color: #fff; text-decoration: none; font-size: 0.95rem; position: relative; }
-    nav a::after {
-      content: ""; position: absolute; left: 0; bottom: -4px;
-      width: 0; height: 2px; background: var(--accent); transition: width .25s;
+    nav a {
+      font-family: var(--en); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.15em;
+      color: var(--text); text-decoration: none; transition: color .2s;
     }
-    nav a:hover::after, nav a.active::after { width: 100%; }
+    nav a:hover, nav a.active { color: var(--red); }
+    .btn-contact {
+      background: var(--red); color: #fff; text-decoration: none; font-weight: 700;
+      font-size: 0.9rem; padding: 0.55rem 1.4rem; border: 1px solid var(--red);
+      transition: background .2s, color .2s;
+    }
+    .btn-contact:hover { background: #fff; color: var(--red); }
     .menu-btn {
-      display: none; background: none; border: none; color: #fff;
-      font-size: 1.6rem; cursor: pointer; line-height: 1;
+      display: none; background: none; border: none; cursor: pointer;
+      width: 32px; height: 24px; position: relative;
     }
+    .menu-btn span, .menu-btn::before, .menu-btn::after {
+      content: ""; position: absolute; left: 0; width: 100%; height: 2px; background: var(--red);
+      transition: transform .3s, opacity .3s;
+    }
+    .menu-btn::before { top: 0; } .menu-btn span { top: 11px; } .menu-btn::after { bottom: 0; }
+    .menu-btn.open::before { transform: translateY(11px) rotate(45deg); }
+    .menu-btn.open span { opacity: 0; }
+    .menu-btn.open::after { transform: translateY(-11px) rotate(-45deg); }
 
-    /* ===== Hero ===== */
-    .hero {
-      text-align: center;
-      padding: 6rem 1.5rem 5rem;
-      background: linear-gradient(135deg, var(--navy), var(--navy-light));
-      color: #fff;
+    /* ===== Main visual ===== */
+    .mv {
+      position: relative; min-height: calc(100vh - 70px);
+      display: flex; align-items: center;
+      padding: 4rem 8%;
+      overflow: hidden;
+      /* 写真を使う場合：background: url(images/main.jpg) center/cover; に置き換え */
+      background:
+        radial-gradient(circle at 85% 30%, rgba(224,206,206,0.9) 0, transparent 40%),
+        radial-gradient(circle at 70% 85%, rgba(178,118,118,0.35) 0, transparent 45%),
+        linear-gradient(120deg, #fff 30%, #f7eeee 100%);
     }
-    .avatar {
-      width: 130px; height: 130px; margin: 0 auto 1.5rem;
-      border-radius: 50%; border: 4px solid var(--accent);
-      background: #fff; color: var(--navy);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 3rem; font-weight: bold; overflow: hidden;
+    .mv::after {
+      content: "PROFILE"; position: absolute; right: -1rem; bottom: -2.5rem;
+      font-family: var(--en); font-weight: 900; font-size: clamp(5rem, 16vw, 14rem);
+      color: rgba(171,0,0,0.05); letter-spacing: 0.05em; line-height: 1; pointer-events: none;
     }
-    .hero .role { color: var(--accent); font-weight: bold; letter-spacing: 0.1em; font-size: 0.95rem; }
-    .hero h1 { font-size: 2.4rem; margin: 0.3rem 0 0.8rem; }
-    .hero p.lead { max-width: 560px; margin: 0 auto; opacity: 0.92; }
-    .btns { margin-top: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 0.75rem 2rem; border-radius: 999px;
-      font-weight: bold; text-decoration: none; transition: transform .2s, box-shadow .2s;
+    .catch { position: relative; z-index: 1; max-width: 640px; }
+    .catch .en {
+      font-family: var(--en); color: var(--rose); font-weight: 700; letter-spacing: 0.3em; font-size: 0.9rem;
     }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
-    .btn-primary { background: var(--accent); color: var(--navy); }
-    .btn-outline { border: 2px solid #fff; color: #fff; }
+    .catch h1 {
+      font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.5; color: var(--red);
+      margin: 0.8rem 0 1.5rem; letter-spacing: 0.1em;
+    }
+    .catch p { font-size: 1.05rem; }
+    .catch .name { margin-top: 2rem; font-weight: 700; letter-spacing: 0.2em; }
+    .catch .name small { display: block; font-family: var(--en); color: var(--rose); font-size: 0.8rem; }
+    .fade-left { animation: fadeLeft 1.8s ease both; }
+    @keyframes fadeLeft { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
 
-    /* ===== Sections ===== */
-    section { max-width: 1000px; margin: 0 auto; padding: 4.5rem 1.5rem; }
-    .section-title { text-align: center; margin-bottom: 2.5rem; }
-    .section-title .en { color: var(--accent); font-weight: bold; letter-spacing: 0.2em; font-size: 0.85rem; }
-    .section-title h2 { font-size: 1.7rem; color: var(--navy); }
-    .alt-bg { background: #fff; }
-    .alt-bg > section { padding-top: 4.5rem; }
-
-    /* About */
-    .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2.5rem; align-items: start; }
-    .about-grid p + p { margin-top: 1rem; }
-    .facts { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.5rem; }
-    .facts dl { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem 1rem; }
-    .facts dt { color: var(--muted); font-size: 0.9rem; }
-    .facts dd { font-weight: bold; }
-
-    /* Skills */
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-    .skill-box { background: var(--bg); border-radius: var(--radius); padding: 1.5rem; }
-    .skill-box h3 { color: var(--navy); font-size: 1.1rem; margin-bottom: 1rem; }
-    .skill { margin-bottom: 0.9rem; }
-    .skill-head { display: flex; justify-content: space-between; font-size: 0.9rem; }
-    .bar { height: 8px; background: #e3e6ea; border-radius: 99px; overflow: hidden; margin-top: 0.3rem; }
-    .bar span {
-      display: block; height: 100%; width: 0;
-      background: linear-gradient(90deg, var(--navy-light), var(--accent));
-      border-radius: 99px; transition: width 1.2s ease;
+    /* ===== Section common ===== */
+    section { padding: 6rem 1.5rem; }
+    .inner { max-width: 1050px; margin: 0 auto; }
+    .title { display: flex; align-items: baseline; margin-bottom: 3rem; line-height: 1.2; }
+    .title::after {
+      content: ""; flex: 1; height: 2px; background: var(--pink); margin-left: 1rem; align-self: center;
     }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tag {
-      font-size: 0.8rem; padding: 0.2rem 0.75rem; border-radius: 99px;
-      background: #e8eef6; color: var(--navy);
+    .title .main { font-family: var(--en); font-weight: 900; color: var(--red); font-size: 2.5rem; letter-spacing: 0.05em; }
+    .title .sub { color: var(--pink); font-weight: 700; font-size: 1.1rem; margin-left: 0.8rem; }
+    .title.center { justify-content: center; flex-direction: column; align-items: center; text-align: center; }
+    .title.center::after { display: none; }
+    .title.center .sub { margin: 0.6rem 0 0; }
+    .title.white .main, .title.white .sub { color: #fff; }
+    .title.white::after { background: rgba(255,255,255,0.7); }
+    .bg-gray { background: var(--gray); }
+    .marker { background: linear-gradient(transparent 60%, var(--pink) 60%); }
+    .lead-text { font-size: 1.35rem; font-weight: 700; color: var(--brown); letter-spacing: 0.1em; line-height: 1.8; margin-bottom: 1.8rem; }
+
+    /* 写真の差し替え枠 */
+    .photo {
+      background: linear-gradient(135deg, var(--pink), var(--rose));
+      color: rgba(255,255,255,0.9); display: flex; align-items: center; justify-content: center;
+      font-family: var(--en); font-weight: 700; letter-spacing: 0.3em; font-size: 0.9rem;
     }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Message */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .two-col .photo { aspect-ratio: 4 / 5; }
+    .message p + p { margin-top: 1.2rem; }
+    .sign { text-align: right; margin-top: 2rem; font-weight: 700; letter-spacing: 0.2em; }
+
+    /* Profile */
+    .profile-head { display: grid; grid-template-columns: 280px 1fr; gap: 3rem; align-items: start; margin-bottom: 3.5rem; }
+    .profile-head .photo { aspect-ratio: 1; }
+    .profile-name { font-size: 1.7rem; font-weight: 700; letter-spacing: 0.2em; line-height: 1.4; }
+    .profile-name small { display: block; font-family: var(--en); color: var(--rose); font-size: 0.85rem; letter-spacing: 0.2em; }
+    .profile-role { color: var(--red); font-weight: 700; margin: 0.6rem 0 1.2rem; }
+    .data-table { width: 100%; border-collapse: collapse; }
+    .data-table th, .data-table td { padding: 1rem 1.2rem; text-align: left; vertical-align: top; border-bottom: 1px solid #fff; }
+    .data-table th { width: 26%; background: var(--red); color: #fff; font-weight: 700; white-space: nowrap; }
+    .data-table td { background: #fff; }
+    .data-table ul li { padding-left: 1.1em; position: relative; }
+    .data-table ul li::before { content: "・"; position: absolute; left: 0; color: var(--rose); }
+
+    /* Vision */
+    .vmp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .vmp div { border-top: 3px solid var(--red); padding-top: 1.2rem; }
+    .vmp .en { font-family: var(--en); font-weight: 900; color: var(--red); letter-spacing: 0.15em; }
+    .vmp .ja { font-size: 0.8rem; color: var(--rose); margin-left: 0.4rem; }
+    .vmp p { margin-top: 0.6rem; font-weight: 700; color: var(--brown); font-size: 1.05rem; line-height: 1.8; }
+
+    /* Service */
+    .service { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
+    .service + .service { margin-top: 5rem; }
+    .service:nth-of-type(even) .photo { order: 2; }
+    .service .photo { aspect-ratio: 3 / 2; }
+    .num { font-family: var(--en); font-weight: 900; font-size: 3.6rem; color: var(--pink); line-height: 1; }
+    .service h3 { font-size: 1.4rem; color: var(--red); letter-spacing: 0.1em; margin: 0.6rem 0 1rem; line-height: 1.6; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+    .tag { font-size: 0.78rem; padding: 0.15rem 0.8rem; border: 1px solid var(--rose); color: var(--rose); }
 
     /* Works */
-    .filters { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 2rem; }
-    .filters button {
-      border: 2px solid var(--navy); background: transparent; color: var(--navy);
-      padding: 0.35rem 1.2rem; border-radius: 99px; cursor: pointer; font-size: 0.9rem;
-      font-family: inherit; transition: background .2s, color .2s;
-    }
-    .filters button.active, .filters button:hover { background: var(--navy); color: #fff; }
-    .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
-    .work {
-      background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
-      overflow: hidden; display: flex; flex-direction: column;
-      transition: transform .25s, box-shadow .25s;
-    }
-    .work:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.12); }
-    .work.hidden { display: none; }
-    .thumb {
-      aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center;
-      color: #fff; font-size: 2.2rem;
-    }
-    .thumb.web { background: linear-gradient(135deg, #3d6a9e, #6fa3d8); }
-    .thumb.app { background: linear-gradient(135deg, #2f7a6b, #5fbfa8); }
-    .thumb.design { background: linear-gradient(135deg, #c27c1e, #f2b134); }
-    .work-body { padding: 1.2rem 1.3rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
-    .work-body h3 { color: var(--navy); font-size: 1.1rem; margin-bottom: 0.4rem; }
-    .work-body p { font-size: 0.92rem; color: #444; flex: 1; margin-bottom: 0.9rem; }
-    .work-body .links { margin-top: 0.9rem; font-size: 0.9rem; display: flex; gap: 1rem; }
+    .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 2rem; }
+    .work { background: #fff; transition: transform .3s; }
+    .work:hover { transform: translateY(-4px); }
+    .work .photo { aspect-ratio: 16 / 10; }
+    .work-body { padding: 1.2rem 0.2rem 0; }
+    .work-cat { font-family: var(--en); font-size: 0.75rem; color: var(--rose); letter-spacing: 0.2em; font-weight: 700; }
+    .work h3 { font-size: 1.1rem; color: var(--text); margin: 0.2rem 0 0.5rem; line-height: 1.6; }
+    .work p { font-size: 0.9rem; color: #555; }
+    .work a.more { display: inline-block; margin-top: 0.6rem; font-size: 0.88rem; font-weight: 700; text-decoration: none; }
+    .work a.more:hover { text-decoration: underline; }
 
-    /* Career timeline */
-    .timeline { position: relative; max-width: 720px; margin: 0 auto; padding-left: 2rem; }
-    .timeline::before {
-      content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px;
-      width: 2px; background: #d4dbe5;
+    /* Episode */
+    .episode {
+      background: linear-gradient(rgba(90,47,43,0.88), rgba(90,47,43,0.88)),
+                  linear-gradient(135deg, var(--rose), var(--brown));
+      /* 写真を使う場合：linear-gradient(rgba(90,47,43,.85),rgba(90,47,43,.85)), url(images/episode.jpg) center/cover */
+      color: #fff;
     }
-    .tl-item { position: relative; margin-bottom: 2rem; }
-    .tl-item::before {
-      content: ""; position: absolute; left: -2rem; top: 6px;
-      width: 16px; height: 16px; border-radius: 50%;
-      background: var(--accent); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--accent);
+    .episode .lead-text { color: #fff; }
+    .episode p + p { margin-top: 1.2rem; }
+    .episode-body { max-width: 760px; }
+
+    /* News */
+    .news-list li { border-bottom: 1px solid #e6e6e6; }
+    .news-list li:first-child { border-top: 1px solid #e6e6e6; }
+    .news-list a {
+      display: grid; grid-template-columns: 120px 110px 1fr; gap: 1rem; align-items: center;
+      padding: 1.3rem 0.5rem; text-decoration: none; color: var(--text); transition: background .2s;
     }
-    .tl-date { color: var(--navy-light); font-weight: bold; font-size: 0.9rem; }
-    .tl-item h3 { font-size: 1.05rem; color: var(--navy); }
-    .tl-item p { font-size: 0.92rem; color: #444; }
+    .news-list a:hover { background: var(--gray); }
+    .news-list time { font-family: var(--en); color: var(--muted); letter-spacing: 0.1em; }
+    .news-list .cat { font-size: 0.75rem; text-align: center; background: var(--pink); color: var(--brown); padding: 0.1rem 0; }
+
+    /* SNS */
+    .sns-btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .sns-btns a {
+      display: flex; align-items: center; justify-content: center; gap: 0.7rem;
+      border: 1px solid var(--red); color: var(--red); text-decoration: none;
+      padding: 1rem; font-family: var(--en); font-weight: 700; letter-spacing: 0.15em;
+      transition: background .2s, color .2s, border-color .2s;
+    }
+    .sns-btns a:hover { background: var(--rose); border-color: var(--rose); color: #fff; }
+    .sns-btns svg { width: 20px; height: 20px; fill: currentColor; }
 
     /* Contact */
-    .contact-box {
-      max-width: 640px; margin: 0 auto; text-align: center;
-      background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
-      padding: 2.5rem 2rem;
+    .contact { text-align: center; }
+    .contact p { margin-bottom: 2.2rem; }
+    .btn-big {
+      display: inline-block; min-width: 320px; padding: 1.2rem 2rem;
+      background: var(--red); color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.15em;
+      border: 1px solid var(--red); transition: background .25s, color .25s;
     }
-    .contact-box p { margin-bottom: 1.5rem; }
-    .social { display: flex; justify-content: center; gap: 1rem; margin-top: 1.8rem; flex-wrap: wrap; }
-    .social a {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      padding: 0.45rem 1.1rem; border-radius: 99px; background: var(--bg);
-      color: var(--navy); text-decoration: none; font-size: 0.9rem; font-weight: bold;
-    }
-    .social a:hover { background: #e8eef6; }
-    .social svg { width: 18px; height: 18px; fill: currentColor; }
+    .btn-big:hover { background: #fff; color: var(--red); }
 
     /* Footer */
-    footer {
-      text-align: center; padding: 1.8rem; background: var(--navy);
-      color: #cfd8e3; font-size: 0.85rem;
-    }
+    footer { background: var(--gray); padding: 3.5rem 1.5rem 2rem; text-align: center; }
+    footer .logo { display: inline-block; margin-bottom: 1.2rem; }
+    footer nav { justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
+    footer .copy { font-family: var(--en); font-size: 0.8rem; color: var(--muted); }
 
-    /* Back to top */
     .to-top {
-      position: fixed; right: 1.2rem; bottom: 1.2rem; width: 46px; height: 46px;
-      border-radius: 50%; border: none; background: var(--accent); color: var(--navy);
-      font-size: 1.3rem; cursor: pointer; box-shadow: var(--shadow);
-      opacity: 0; pointer-events: none; transition: opacity .3s;
+      position: fixed; right: 1.2rem; bottom: 1.2rem; width: 52px; height: 52px; border: none;
+      background: var(--brown); color: #fff; font-family: var(--en); font-size: 0.65rem; font-weight: 700;
+      letter-spacing: 0.1em; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s;
     }
     .to-top.show { opacity: 1; pointer-events: auto; }
 
-    /* Fade-in on scroll */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s, transform .7s; }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .9s, transform .9s; }
     .reveal.visible { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .bar span { transition: none; }
+      .reveal, .fade-left { opacity: 1; transform: none; transition: none; animation: none; }
     }
 
     /* ===== Responsive ===== */
-    @media (max-width: 760px) {
-      header { padding: 0.8rem 1.2rem; }
+    @media (max-width: 900px) {
+      header { padding: 0.7rem 1.2rem; }
       .menu-btn { display: block; }
-      nav {
-        position: absolute; top: 100%; left: 0; right: 0;
-        background: var(--navy); flex-direction: column; gap: 0;
-        max-height: 0; overflow: hidden; transition: max-height .3s;
+      .header-right nav {
+        position: absolute; top: 100%; left: 0; right: 0; background: #fff;
+        flex-direction: column; gap: 0; max-height: 0; overflow: hidden; transition: max-height .35s;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.06);
       }
-      nav.open { max-height: 400px; }
-      nav a { padding: 0.9rem 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); }
-      nav a::after { display: none; }
-      .hero { padding: 4.5rem 1.2rem 4rem; }
-      .hero h1 { font-size: 1.9rem; }
-      .about-grid { grid-template-columns: 1fr; }
-      section { padding: 3.5rem 1.2rem; }
+      .header-right nav.open { max-height: 500px; }
+      .header-right nav a { padding: 1rem 1.5rem; border-top: 1px solid var(--gray); }
+      .header-right .btn-contact { display: none; }
+      section { padding: 4.5rem 1.2rem; }
+      .title .main { font-size: 2rem; }
+      .two-col, .service, .profile-head { grid-template-columns: 1fr; gap: 2rem; }
+      .service:nth-of-type(even) .photo { order: 0; }
+      .profile-head .photo { max-width: 260px; }
+      .vmp { grid-template-columns: 1fr; }
+      .data-table th, .data-table td { display: block; width: 100%; }
+      .news-list a { grid-template-columns: 1fr; gap: 0.3rem; }
+      .news-list .cat { width: 100px; }
+      .btn-big { min-width: 0; width: 100%; }
     }
   </style>
 </head>
 <body>
   <!-- ======================================================
        【 】で囲まれた部分をご自身の情報に書き換えてください
+       写真は class="photo" の中の文字を <img src="images/xxx.jpg" alt="..."> に置き換え
        ====================================================== -->
 
   <header>
-    <a href="#top" class="logo">【名前】<span>.</span></a>
-    <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false">&#9776;</button>
-    <nav>
-      <a href="#about">プロフィール</a>
-      <a href="#skills">スキル</a>
-      <a href="#works">制作実績</a>
-      <a href="#career">経歴</a>
-      <a href="#contact">お問い合わせ</a>
-    </nav>
+    <a href="#top" class="logo"><small>【肩書き】</small><strong>【名前】</strong></a>
+    <div class="header-right">
+      <nav>
+        <a href="#message">MESSAGE</a>
+        <a href="#profile">PROFILE</a>
+        <a href="#service">SERVICE</a>
+        <a href="#works">WORKS</a>
+        <a href="#news">NEWS</a>
+      </nav>
+      <a href="#contact" class="btn-contact">お問い合わせ</a>
+      <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+    </div>
   </header>
 
-  <div class="hero" id="top">
-    <!-- 写真を使う場合は中の文字を <img src="images/profile.jpg" alt="【名前】"> に置き換え -->
-    <div class="avatar">P</div>
-    <p class="role">【肩書き 例：Web Developer / Designer】</p>
-    <h1>【名前】</h1>
-    <p class="lead">【キャッチコピー 例：使う人の目線で、シンプルで分かりやすいWebサイトとアプリをつくっています。】</p>
-    <div class="btns">
-      <a href="#works" class="btn btn-primary">制作実績を見る</a>
-      <a href="#contact" class="btn btn-outline">お問い合わせ</a>
+  <!-- ===== メインビジュアル ===== -->
+  <div class="mv" id="top">
+    <div class="catch fade-left">
+      <p class="en">WELCOME TO MY PROFILE</p>
+      <h1>【キャッチコピー<br>2行くらいで】</h1>
+      <p>【サブコピー：どんな人で、何ができるかを一文で。】</p>
+      <p class="name"><small>【NAME IN ENGLISH】</small>【名前】</p>
     </div>
   </div>
 
-  <!-- ===== プロフィール ===== -->
-  <section id="about" class="reveal">
-    <div class="section-title">
-      <p class="en">ABOUT</p>
-      <h2>プロフィール</h2>
-    </div>
-    <div class="about-grid">
-      <div>
-        <p>【自己紹介文 1段落目：何をしている人か、今の仕事・活動内容などを2〜3文で。】</p>
-        <p>【自己紹介文 2段落目：得意なこと、大切にしている考え方、今後やっていきたいことなど。】</p>
-      </div>
-      <div class="facts">
-        <dl>
-          <dt>名前</dt><dd>【名前】</dd>
-          <dt>拠点</dt><dd>【例：東京都】</dd>
-          <dt>職種</dt><dd>【例：Webエンジニア】</dd>
-          <dt>趣味</dt><dd>【例：カメラ、旅行】</dd>
-        </dl>
+  <!-- ===== MESSAGE ===== -->
+  <section id="message">
+    <div class="inner">
+      <div class="title reveal"><span class="main">MESSAGE</span><span class="sub">ご挨拶</span></div>
+      <div class="two-col">
+        <div class="message reveal">
+          <p class="lead-text">【メッセージの見出し<br>一番伝えたいひとこと】</p>
+          <p>【ご挨拶本文 1段落目：はじめまして。〇〇をしている【名前】です。…】</p>
+          <p>【ご挨拶本文 2段落目：大切にしていること、<span class="marker">強調したい言葉</span>など。】</p>
+          <p class="sign">【名前】</p>
+        </div>
+        <div class="photo reveal">PHOTO</div>
       </div>
     </div>
   </section>
 
-  <!-- ===== スキル ===== -->
-  <div class="alt-bg">
-    <section id="skills" class="reveal">
-      <div class="section-title">
-        <p class="en">SKILLS</p>
-        <h2>スキル</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-box">
-          <h3>フロントエンド</h3>
-          <!-- data-level の数値（0〜100）でバーの長さが変わります -->
-          <div class="skill"><div class="skill-head"><span>HTML / CSS</span><span>【経験年数】</span></div><div class="bar"><span data-level="90"></span></div></div>
-          <div class="skill"><div class="skill-head"><span>JavaScript</span><span>【経験年数】</span></div><div class="bar"><span data-level="75"></span></div></div>
-          <div class="skill"><div class="skill-head"><span>【スキル名】</span><span>【経験年数】</span></div><div class="bar"><span data-level="60"></span></div></div>
-        </div>
-        <div class="skill-box">
-          <h3>バックエンド</h3>
-          <div class="skill"><div class="skill-head"><span>【スキル名】</span><span>【経験年数】</span></div><div class="bar"><span data-level="70"></span></div></div>
-          <div class="skill"><div class="skill-head"><span>【スキル名】</span><span>【経験年数】</span></div><div class="bar"><span data-level="55"></span></div></div>
-          <div class="skill"><div class="skill-head"><span>【スキル名】</span><span>【経験年数】</span></div><div class="bar"><span data-level="45"></span></div></div>
-        </div>
-        <div class="skill-box">
-          <h3>ツール・その他</h3>
-          <div class="tags">
-            <span class="tag">Git / GitHub</span>
-            <span class="tag">VS Code</span>
-            <span class="tag">Figma</span>
-            <span class="tag">【ツール名】</span>
-            <span class="tag">【ツール名】</span>
-            <span class="tag">【資格名】</span>
-          </div>
+  <!-- ===== PROFILE ===== -->
+  <section id="profile" class="bg-gray">
+    <div class="inner">
+      <div class="title reveal"><span class="main">PROFILE</span><span class="sub">プロフィール</span></div>
+      <div class="profile-head reveal">
+        <div class="photo">PHOTO</div>
+        <div>
+          <p class="profile-name"><small>【NAME IN ENGLISH】</small>【名前】</p>
+          <p class="profile-role">【肩書き・所属】</p>
+          <p>【略歴：出身、これまでの歩み、今の活動などを3〜4文で。】</p>
         </div>
       </div>
-    </section>
-  </div>
+      <table class="data-table reveal">
+        <tr><th>経歴</th><td><ul>
+          <li>【20XX年　〇〇大学 卒業】</li>
+          <li>【20XX年　株式会社〇〇 入社】</li>
+          <li>【20XX年〜現在　〇〇として活動】</li>
+        </ul></td></tr>
+        <tr><th>スキル</th><td><ul>
+          <li>【例：HTML / CSS / JavaScript】</li>
+          <li>【例：Webデザイン（Figma）】</li>
+        </ul></td></tr>
+        <tr><th>資格</th><td><ul><li>【資格名】</li></ul></td></tr>
+        <tr><th>趣味</th><td>【例：カメラ、旅行】</td></tr>
+      </table>
+    </div>
+  </section>
 
-  <!-- ===== 制作実績 ===== -->
-  <section id="works" class="reveal">
-    <div class="section-title">
-      <p class="en">WORKS</p>
-      <h2>制作実績</h2>
+  <!-- ===== VISION / MISSION / VALUE ===== -->
+  <section>
+    <div class="inner">
+      <div class="vmp">
+        <div class="reveal"><span class="en">VISION</span><span class="ja">目指す姿</span><p>【目指している将来像を一文で】</p></div>
+        <div class="reveal"><span class="en">MISSION</span><span class="ja">役割</span><p>【自分が果たしたい役割を一文で】</p></div>
+        <div class="reveal"><span class="en">VALUE</span><span class="ja">大切にすること</span><p>【大切にしている価値観を一文で】</p></div>
+      </div>
     </div>
-    <div class="filters">
-      <button class="active" data-filter="all">すべて</button>
-      <button data-filter="web">Webサイト</button>
-      <button data-filter="app">アプリ</button>
-      <button data-filter="design">デザイン</button>
-    </div>
-    <div class="works-grid">
-      <!-- data-category は web / app / design のいずれか。thumb の中身は画像 <img> に置き換え可 -->
-      <article class="work" data-category="web">
-        <div class="thumb web">&#128187;</div>
-        <div class="work-body">
-          <h3>【作品名】</h3>
-          <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
-          <div class="links"><a href="#">サイトを見る &rarr;</a><a href="#">GitHub</a></div>
+  </section>
+
+  <!-- ===== SERVICE ===== -->
+  <section id="service" class="bg-gray">
+    <div class="inner">
+      <div class="title reveal"><span class="main">SERVICE</span><span class="sub">できること</span></div>
+      <div class="service reveal">
+        <div class="photo">PHOTO</div>
+        <div>
+          <p class="num">01</p>
+          <h3>【できること1：例 Webサイト制作】</h3>
+          <p>【説明：どんな依頼に、どう応えられるか。】</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">【技術】</span></div>
         </div>
-      </article>
-      <article class="work" data-category="app">
-        <div class="thumb app">&#128241;</div>
-        <div class="work-body">
-          <h3>【作品名】</h3>
-          <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
+      </div>
+      <div class="service reveal">
+        <div class="photo">PHOTO</div>
+        <div>
+          <p class="num">02</p>
+          <h3>【できること2：例 業務改善・ツール開発】</h3>
+          <p>【説明：どんな依頼に、どう応えられるか。】</p>
           <div class="tags"><span class="tag">JavaScript</span><span class="tag">【技術】</span></div>
-          <div class="links"><a href="#">デモ &rarr;</a><a href="#">GitHub</a></div>
         </div>
-      </article>
-      <article class="work" data-category="design">
-        <div class="thumb design">&#127912;</div>
-        <div class="work-body">
-          <h3>【作品名】</h3>
-          <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
-          <div class="tags"><span class="tag">Figma</span><span class="tag">UI設計</span></div>
-          <div class="links"><a href="#">詳細を見る &rarr;</a></div>
-        </div>
-      </article>
-      <article class="work" data-category="web">
-        <div class="thumb web">&#127760;</div>
-        <div class="work-body">
-          <h3>このポートフォリオサイト</h3>
-          <p>HTML / CSS / JavaScript だけで作った1ファイル構成のサイト。GitHub Pages で公開し、スマホ表示・スクロール演出・実績の絞り込みに対応しています。</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-          <div class="links"><a href="https://github.com/yamauchi-pc/test-homepage">GitHub</a></div>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
 
-  <!-- ===== 経歴 ===== -->
-  <div class="alt-bg">
-    <section id="career" class="reveal">
-      <div class="section-title">
-        <p class="en">CAREER</p>
-        <h2>経歴</h2>
+  <!-- ===== WORKS ===== -->
+  <section id="works">
+    <div class="inner">
+      <div class="title reveal"><span class="main">WORKS</span><span class="sub">制作実績</span></div>
+      <div class="works-grid">
+        <article class="work reveal">
+          <div class="photo">PHOTO</div>
+          <div class="work-body">
+            <p class="work-cat">WEBSITE</p>
+            <h3>【作品名】</h3>
+            <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
+            <a class="more" href="#">詳しく見る &rarr;</a>
+          </div>
+        </article>
+        <article class="work reveal">
+          <div class="photo">PHOTO</div>
+          <div class="work-body">
+            <p class="work-cat">APPLICATION</p>
+            <h3>【作品名】</h3>
+            <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
+            <a class="more" href="#">詳しく見る &rarr;</a>
+          </div>
+        </article>
+        <article class="work reveal">
+          <div class="photo">PHOTO</div>
+          <div class="work-body">
+            <p class="work-cat">WEBSITE</p>
+            <h3>このプロフィールサイト</h3>
+            <p>HTML / CSS / JavaScript の1ファイルで制作し、GitHub Pages で公開しています。</p>
+            <a class="more" href="https://github.com/yamauchi-pc/test-homepage">GitHub &rarr;</a>
+          </div>
+        </article>
       </div>
-      <div class="timeline">
-        <div class="tl-item">
-          <p class="tl-date">【20XX年 〜 現在】</p>
-          <h3>【会社名・所属】</h3>
-          <p>【担当業務や主な成果】</p>
-        </div>
-        <div class="tl-item">
-          <p class="tl-date">【20XX年 〜 20XX年】</p>
-          <h3>【会社名・所属】</h3>
-          <p>【担当業務や主な成果】</p>
-        </div>
-        <div class="tl-item">
-          <p class="tl-date">【20XX年】</p>
-          <h3>【学校名・学部 卒業】</h3>
-          <p>【専攻や学んだこと】</p>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ===== お問い合わせ ===== -->
-  <section id="contact" class="reveal">
-    <div class="section-title">
-      <p class="en">CONTACT</p>
-      <h2>お問い合わせ</h2>
     </div>
-    <div class="contact-box">
-      <p>お仕事のご相談・ご質問など、お気軽にご連絡ください。</p>
-      <a class="btn btn-primary" href="mailto:info@example.com">メールで連絡する</a>
-      <div class="social">
+  </section>
+
+  <!-- ===== EPISODE ===== -->
+  <section class="episode">
+    <div class="inner">
+      <div class="title white reveal"><span class="main">EPISODE</span><span class="sub">私の原点</span></div>
+      <div class="episode-body reveal">
+        <p class="lead-text">【エピソードの見出し：転機になった出来事】</p>
+        <p>【本文：今の仕事や考え方につながった経験、きっかけ、そこから学んだことなど。】</p>
+        <p>【本文：その経験が、今の活動にどう生きているか。】</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section id="news">
+    <div class="inner">
+      <div class="title reveal"><span class="main">NEWS</span><span class="sub">お知らせ</span></div>
+      <ul class="news-list reveal">
+        <li><a href="#"><time datetime="2026-12-04">2026.12.04</time><span class="cat">お知らせ</span><span>プロフィールサイトを公開しました</span></a></li>
+        <li><a href="#"><time>20XX.XX.XX</time><span class="cat">【カテゴリ】</span><span>【お知らせのタイトル】</span></a></li>
+        <li><a href="#"><time>20XX.XX.XX</time><span class="cat">【カテゴリ】</span><span>【お知らせのタイトル】</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== OFFICIAL SNS ===== -->
+  <section class="bg-gray">
+    <div class="inner">
+      <div class="title reveal"><span class="main">OFFICIAL SNS</span></div>
+      <div class="sns-btns reveal">
         <a href="https://github.com/yamauchi-pc">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
-          GitHub
+          GITHUB
         </a>
         <a href="#">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.2 8.2L23.3 22h-6.6l-5.2-6.8L5.5 22H2.4l7.7-8.8L2 2h6.8l4.7 6.2L18.9 2Zm-1.2 18h1.8L7.4 3.9H5.5L17.7 20Z"/></svg>
-          【X（旧Twitter）】
+          【X】
         </a>
       </div>
     </div>
   </section>
 
-  <footer>&copy; <span id="year">2026</span> 【名前】. All rights reserved.</footer>
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="inner">
+      <div class="title center reveal"><span class="main">CONTACT</span><span class="sub">お問い合わせ</span></div>
+      <p class="reveal">お仕事のご相談・ご質問など、お気軽にご連絡ください。</p>
+      <a class="btn-big reveal" href="mailto:info@example.com">メールでお問い合わせ</a>
+    </div>
+  </section>
 
-  <button class="to-top" aria-label="ページの先頭へ戻る">&#8593;</button>
+  <footer>
+    <a href="#top" class="logo"><small>【肩書き】</small><strong>【名前】</strong></a>
+    <nav>
+      <a href="#message">MESSAGE</a>
+      <a href="#profile">PROFILE</a>
+      <a href="#service">SERVICE</a>
+      <a href="#works">WORKS</a>
+      <a href="#news">NEWS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <p class="copy">&copy; <span id="year">2026</span> 【NAME】</p>
+  </footer>
+
+  <button class="to-top" aria-label="ページの先頭へ戻る">PAGE<br>TOP</button>
 
   <script>
-    // 年を自動更新
     document.getElementById('year').textContent = new Date().getFullYear();
 
     // スマホ用メニュー
     const menuBtn = document.querySelector('.menu-btn');
-    const nav = document.querySelector('nav');
-    menuBtn.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
+    const nav = document.querySelector('.header-right nav');
+    const setMenu = open => {
+      nav.classList.toggle('open', open);
+      menuBtn.classList.toggle('open', open);
       menuBtn.setAttribute('aria-expanded', open);
-    });
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      nav.classList.remove('open');
-      menuBtn.setAttribute('aria-expanded', false);
-    }));
+    };
+    menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
-    // スクロールで表示 + スキルバーのアニメーション
+    // スクロールでふわっと表示
     const io = new IntersectionObserver(entries => {
       entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('visible');
-        e.target.querySelectorAll('.bar span').forEach(b => b.style.width = b.dataset.level + '%');
-        io.unobserve(e.target);
+        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // 制作実績の絞り込み
-    const filterBtns = document.querySelectorAll('.filters button');
-    filterBtns.forEach(btn => btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const f = btn.dataset.filter;
-      document.querySelectorAll('.work').forEach(w => {
-        w.classList.toggle('hidden', f !== 'all' && w.dataset.category !== f);
-      });
-    }));
-
-    // 現在のセクションをナビで強調
-    const navLinks = nav.querySelectorAll('a');
+    // 今見ているセクションをメニューで強調
+    const links = nav.querySelectorAll('a');
     const spy = new IntersectionObserver(entries => {
       entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
 
-    // トップへ戻るボタン
+    // ページトップ
     const toTop = document.querySelector('.to-top');
-    window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500));
+    window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 600));
     toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   </script>
 </body>
