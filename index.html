@@ -5,70 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- 検索エンジンに載せない設定。検索に出したくなったらこの行を削除 -->
   <meta name="robots" content="noindex">
-  <title>【名前】 | Profile</title>
-  <meta name="description" content="【名前】のプロフィールサイト。">
-  <meta property="og:title" content="【名前】 | Profile">
-  <meta property="og:description" content="【名前】のプロフィールサイト。">
-  <meta property="og:type" content="website">
+  <title>山内 祐司 | 株式会社ファインシステム 取締役COO</title>
+  <meta name="description" content="株式会社ファインシステム 取締役COO 山内祐司のプロフィールサイト。IT×Designのチカラで、幸せにして、幸せになる。">
+  <meta property="og:title" content="山内 祐司 | 株式会社ファインシステム 取締役COO">
+  <meta property="og:description" content="IT×Designのチカラで、幸せにして、幸せになる。">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://yamauchi-pc.github.io/test-homepage/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%23ab0000'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>P</text></svg>">
+  <meta property="og:image" content="https://yamauchi-pc.github.io/test-homepage/images/profile.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%230a4ea2'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='bold'>Y</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --red: #ab0000;
-      --rose: #b27676;
-      --pink: #e0cece;
-      --brown: #5a2f2b;
-      --gray: #f5f5f5;
-      --text: #333;
-      --muted: #7a8084;
+      --blue: #0a4ea2;      /* メイン */
+      --sky: #2f8ae0;       /* アクセント */
+      --pale: #cfe1f5;      /* 薄い青（線・サブ見出し） */
+      --navy: #0c2340;      /* 濃紺（背景・ボタン） */
+      --gray: #f3f6fa;
+      --text: #2a3340;
+      --muted: #6d7a8a;
       --en: "Lato", sans-serif;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; scroll-padding-top: 80px; }
     body {
       font-family: "Lato", "Noto Sans JP", "游ゴシック体", YuGothic, "Yu Gothic Medium", sans-serif;
-      color: var(--text);
-      background: #fff;
-      line-height: 2;
-      letter-spacing: 0.05em;
+      color: var(--text); background: #fff; line-height: 2; letter-spacing: 0.05em;
     }
-    a { color: var(--red); }
+    a { color: var(--blue); }
     img { max-width: 100%; display: block; }
     ul { list-style: none; }
 
     /* ===== Header ===== */
     header {
       position: sticky; top: 0; z-index: 100;
-      background: rgba(255,255,255,0.96);
-      border-bottom: 1px solid var(--gray);
+      background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--gray);
       padding: 0.8rem 2.5rem;
       display: flex; justify-content: space-between; align-items: center; gap: 1rem;
     }
-    .logo { text-decoration: none; color: var(--red); line-height: 1.3; }
-    .logo small { display: block; font-size: 0.72rem; color: var(--rose); letter-spacing: 0.15em; }
-    .logo strong { font-size: 1.35rem; letter-spacing: 0.12em; }
+    .logo { text-decoration: none; color: var(--blue); line-height: 1.35; }
+    .logo small { display: block; font-size: 0.7rem; color: var(--muted); letter-spacing: 0.1em; }
+    .logo strong { font-size: 1.35rem; letter-spacing: 0.15em; }
     .header-right { display: flex; align-items: center; gap: 1.8rem; }
-    nav { display: flex; gap: 1.6rem; }
+    nav { display: flex; gap: 1.5rem; }
     nav a {
-      font-family: var(--en); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.15em;
+      font-family: var(--en); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.15em;
       color: var(--text); text-decoration: none; transition: color .2s;
     }
-    nav a:hover, nav a.active { color: var(--red); }
+    nav a:hover, nav a.active { color: var(--sky); }
     .btn-contact {
-      background: var(--red); color: #fff; text-decoration: none; font-weight: 700;
-      font-size: 0.9rem; padding: 0.55rem 1.4rem; border: 1px solid var(--red);
+      background: var(--blue); color: #fff; text-decoration: none; font-weight: 700;
+      font-size: 0.88rem; padding: 0.55rem 1.4rem; border: 1px solid var(--blue); white-space: nowrap;
       transition: background .2s, color .2s;
     }
-    .btn-contact:hover { background: #fff; color: var(--red); }
-    .menu-btn {
-      display: none; background: none; border: none; cursor: pointer;
-      width: 32px; height: 24px; position: relative;
-    }
+    .btn-contact:hover { background: #fff; color: var(--blue); }
+    .menu-btn { display: none; background: none; border: none; cursor: pointer; width: 32px; height: 24px; position: relative; }
     .menu-btn span, .menu-btn::before, .menu-btn::after {
-      content: ""; position: absolute; left: 0; width: 100%; height: 2px; background: var(--red);
+      content: ""; position: absolute; left: 0; width: 100%; height: 2px; background: var(--blue);
       transition: transform .3s, opacity .3s;
     }
     .menu-btn::before { top: 0; } .menu-btn span { top: 11px; } .menu-btn::after { bottom: 0; }
@@ -79,160 +73,184 @@
     /* ===== Main visual ===== */
     .mv {
       position: relative; min-height: calc(100vh - 70px);
-      display: flex; align-items: center;
-      padding: 4rem 8%;
-      overflow: hidden;
-      /* 写真を使う場合：background: url(images/main.jpg) center/cover; に置き換え */
+      display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 3rem;
+      padding: 4rem 7%; overflow: hidden;
       background:
-        radial-gradient(circle at 85% 30%, rgba(224,206,206,0.9) 0, transparent 40%),
-        radial-gradient(circle at 70% 85%, rgba(178,118,118,0.35) 0, transparent 45%),
-        linear-gradient(120deg, #fff 30%, #f7eeee 100%);
+        radial-gradient(circle at 88% 20%, rgba(47,138,224,0.22) 0, transparent 42%),
+        radial-gradient(circle at 60% 95%, rgba(10,78,162,0.12) 0, transparent 45%),
+        linear-gradient(120deg, #fff 35%, #eaf2fb 100%);
     }
     .mv::after {
-      content: "PROFILE"; position: absolute; right: -1rem; bottom: -2.5rem;
-      font-family: var(--en); font-weight: 900; font-size: clamp(5rem, 16vw, 14rem);
-      color: rgba(171,0,0,0.05); letter-spacing: 0.05em; line-height: 1; pointer-events: none;
+      content: "IT MAKES YOU HAPPY"; position: absolute; left: 0; right: 0; bottom: -1.6rem; text-align: center;
+      font-family: var(--en); font-weight: 900; font-size: clamp(3rem, 9vw, 8.5rem); white-space: nowrap;
+      color: rgba(10,78,162,0.05); letter-spacing: 0.05em; line-height: 1; pointer-events: none;
     }
-    .catch { position: relative; z-index: 1; max-width: 640px; }
-    .catch .en {
-      font-family: var(--en); color: var(--rose); font-weight: 700; letter-spacing: 0.3em; font-size: 0.9rem;
-    }
+    .catch { position: relative; z-index: 1; }
+    .catch .en { font-family: var(--en); color: var(--sky); font-weight: 700; letter-spacing: 0.3em; font-size: 0.9rem; }
     .catch h1 {
-      font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.5; color: var(--red);
-      margin: 0.8rem 0 1.5rem; letter-spacing: 0.1em;
+      font-size: clamp(1.7rem, 3.3vw, 2.8rem); line-height: 1.55; color: var(--blue);
+      margin: 0.8rem 0 1.4rem; letter-spacing: 0.08em;
     }
-    .catch p { font-size: 1.05rem; }
-    .catch .name { margin-top: 2rem; font-weight: 700; letter-spacing: 0.2em; }
-    .catch .name small { display: block; font-family: var(--en); color: var(--rose); font-size: 0.8rem; }
+    .catch h1 .x { color: var(--sky); }
+    .nw { display: inline-block; }
+    .catch p { font-size: 1.02rem; }
+    .catch .name { margin-top: 2.2rem; font-weight: 700; font-size: 1.5rem; letter-spacing: 0.25em; line-height: 1.5; }
+    .catch .name small { display: block; font-size: 0.82rem; color: var(--muted); letter-spacing: 0.1em; font-weight: 500; }
+    .catch .name .roman { display: block; font-family: var(--en); color: var(--sky); font-size: 0.8rem; letter-spacing: 0.3em; }
+    .mv-photo { position: relative; z-index: 1; justify-self: center; width: min(420px, 100%); }
+    .mv-photo::before {
+      content: ""; position: absolute; inset: 1.2rem -1.2rem -1.2rem 1.2rem;
+      border: 2px solid var(--sky);
+    }
+    .mv-photo img { position: relative; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; width: 100%; }
     .fade-left { animation: fadeLeft 1.8s ease both; }
+    .fade-up { animation: fadeUp 1.8s .4s ease both; }
     @keyframes fadeLeft { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
 
     /* ===== Section common ===== */
     section { padding: 6rem 1.5rem; }
     .inner { max-width: 1050px; margin: 0 auto; }
     .title { display: flex; align-items: baseline; margin-bottom: 3rem; line-height: 1.2; }
-    .title::after {
-      content: ""; flex: 1; height: 2px; background: var(--pink); margin-left: 1rem; align-self: center;
-    }
-    .title .main { font-family: var(--en); font-weight: 900; color: var(--red); font-size: 2.5rem; letter-spacing: 0.05em; }
-    .title .sub { color: var(--pink); font-weight: 700; font-size: 1.1rem; margin-left: 0.8rem; }
+    .title::after { content: ""; flex: 1; height: 2px; background: var(--pale); margin-left: 1rem; align-self: center; }
+    .title .main { font-family: var(--en); font-weight: 900; color: var(--blue); font-size: 2.5rem; letter-spacing: 0.05em; }
+    .title .sub { color: var(--sky); font-weight: 700; font-size: 1.05rem; margin-left: 0.8rem; }
     .title.center { justify-content: center; flex-direction: column; align-items: center; text-align: center; }
     .title.center::after { display: none; }
     .title.center .sub { margin: 0.6rem 0 0; }
     .title.white .main, .title.white .sub { color: #fff; }
-    .title.white::after { background: rgba(255,255,255,0.7); }
+    .title.white::after { background: rgba(255,255,255,0.5); }
     .bg-gray { background: var(--gray); }
-    .marker { background: linear-gradient(transparent 60%, var(--pink) 60%); }
-    .lead-text { font-size: 1.35rem; font-weight: 700; color: var(--brown); letter-spacing: 0.1em; line-height: 1.8; margin-bottom: 1.8rem; }
-
-    /* 写真の差し替え枠 */
-    .photo {
-      background: linear-gradient(135deg, var(--pink), var(--rose));
-      color: rgba(255,255,255,0.9); display: flex; align-items: center; justify-content: center;
-      font-family: var(--en); font-weight: 700; letter-spacing: 0.3em; font-size: 0.9rem;
-    }
+    .marker { background: linear-gradient(transparent 60%, var(--pale) 60%); }
+    .lead-text { font-size: 1.3rem; font-weight: 700; color: var(--navy); letter-spacing: 0.08em; line-height: 1.9; margin-bottom: 1.8rem; }
+    .photo { overflow: hidden; background: var(--pale); }
     .photo img { width: 100%; height: 100%; object-fit: cover; }
 
     /* Message */
-    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .two-col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
     .two-col .photo { aspect-ratio: 4 / 5; }
+    .two-col .photo img { object-position: 50% 20%; }
     .message p + p { margin-top: 1.2rem; }
-    .sign { text-align: right; margin-top: 2rem; font-weight: 700; letter-spacing: 0.2em; }
+    .sign { text-align: right; margin-top: 2rem; font-weight: 700; letter-spacing: 0.15em; line-height: 1.6; }
+    .sign small { display: block; font-weight: 500; font-size: 0.8rem; color: var(--muted); letter-spacing: 0.05em; }
 
     /* Profile */
-    .profile-head { display: grid; grid-template-columns: 280px 1fr; gap: 3rem; align-items: start; margin-bottom: 3.5rem; }
-    .profile-head .photo { aspect-ratio: 1; }
+    .profile-head { display: grid; grid-template-columns: 260px 1fr; gap: 3rem; align-items: start; margin-bottom: 3.5rem; }
+    .profile-head .photo { aspect-ratio: 1; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 20px rgba(10,78,162,0.15); }
+    .profile-head .photo img { object-position: 50% 15%; }
     .profile-name { font-size: 1.7rem; font-weight: 700; letter-spacing: 0.2em; line-height: 1.4; }
-    .profile-name small { display: block; font-family: var(--en); color: var(--rose); font-size: 0.85rem; letter-spacing: 0.2em; }
-    .profile-role { color: var(--red); font-weight: 700; margin: 0.6rem 0 1.2rem; }
+    .profile-name small { display: block; font-family: var(--en); color: var(--sky); font-size: 0.85rem; letter-spacing: 0.25em; }
+    .profile-role { color: var(--blue); font-weight: 700; margin: 0.6rem 0 1.2rem; }
     .data-table { width: 100%; border-collapse: collapse; }
-    .data-table th, .data-table td { padding: 1rem 1.2rem; text-align: left; vertical-align: top; border-bottom: 1px solid #fff; }
-    .data-table th { width: 26%; background: var(--red); color: #fff; font-weight: 700; white-space: nowrap; }
+    .data-table th, .data-table td { padding: 1rem 1.2rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--gray); }
+    .data-table th { width: 24%; background: var(--blue); color: #fff; font-weight: 700; white-space: nowrap; }
     .data-table td { background: #fff; }
     .data-table ul li { padding-left: 1.1em; position: relative; }
-    .data-table ul li::before { content: "・"; position: absolute; left: 0; color: var(--rose); }
+    .data-table ul li::before { content: "・"; position: absolute; left: 0; color: var(--sky); }
+    .career li span { display: inline-block; min-width: 6.5em; color: var(--blue); font-weight: 700; }
 
-    /* Vision */
+    /* Mission */
+    .mission-top { text-align: center; margin-bottom: 3rem; }
+    .mission-top .en { font-family: var(--en); font-weight: 900; color: var(--sky); letter-spacing: 0.3em; font-size: 0.9rem; }
+    .mission-top p { font-size: clamp(1.3rem, 2.8vw, 1.9rem); font-weight: 700; color: var(--blue); letter-spacing: 0.1em; line-height: 1.7; margin-top: 0.5rem; }
     .vmp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-    .vmp div { border-top: 3px solid var(--red); padding-top: 1.2rem; }
-    .vmp .en { font-family: var(--en); font-weight: 900; color: var(--red); letter-spacing: 0.15em; }
-    .vmp .ja { font-size: 0.8rem; color: var(--rose); margin-left: 0.4rem; }
-    .vmp p { margin-top: 0.6rem; font-weight: 700; color: var(--brown); font-size: 1.05rem; line-height: 1.8; }
+    .vmp > div { border-top: 3px solid var(--blue); padding-top: 1.2rem; }
+    .vmp .en { font-family: var(--en); font-weight: 900; color: var(--blue); letter-spacing: 0.15em; }
+    .vmp .ja { font-size: 0.8rem; color: var(--sky); margin-left: 0.4rem; }
+    .vmp p { margin-top: 0.6rem; font-weight: 700; color: var(--navy); line-height: 1.8; }
+    .vmp ul li { font-weight: 700; color: var(--navy); line-height: 1.9; }
+    .vmp ul li::before { content: "— "; color: var(--sky); }
+    .note { margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); font-weight: 400; }
 
     /* Service */
     .service { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
     .service + .service { margin-top: 5rem; }
     .service:nth-of-type(even) .photo { order: 2; }
     .service .photo { aspect-ratio: 3 / 2; }
-    .num { font-family: var(--en); font-weight: 900; font-size: 3.6rem; color: var(--pink); line-height: 1; }
-    .service h3 { font-size: 1.4rem; color: var(--red); letter-spacing: 0.1em; margin: 0.6rem 0 1rem; line-height: 1.6; }
+    .service .photo.contain img { object-fit: contain; background: #fff; }
+    .num { font-family: var(--en); font-weight: 900; font-size: 3.6rem; color: var(--pale); line-height: 1; }
+    .service h3 { font-size: 1.4rem; color: var(--blue); letter-spacing: 0.1em; margin: 0.6rem 0 1rem; line-height: 1.6; }
+    .service h3 small { display: block; font-family: var(--en); font-size: 0.75rem; color: var(--sky); letter-spacing: 0.25em; }
     .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
-    .tag { font-size: 0.78rem; padding: 0.15rem 0.8rem; border: 1px solid var(--rose); color: var(--rose); }
+    .tag { font-size: 0.78rem; padding: 0.1rem 0.8rem; border: 1px solid var(--sky); color: var(--sky); }
 
     /* Works */
-    .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 2rem; }
-    .work { background: #fff; transition: transform .3s; }
+    .works-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2.2rem 2rem; }
+    .work { display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .3s; }
     .work:hover { transform: translateY(-4px); }
     .work .photo { aspect-ratio: 16 / 10; }
-    .work-body { padding: 1.2rem 0.2rem 0; }
-    .work-cat { font-family: var(--en); font-size: 0.75rem; color: var(--rose); letter-spacing: 0.2em; font-weight: 700; }
-    .work h3 { font-size: 1.1rem; color: var(--text); margin: 0.2rem 0 0.5rem; line-height: 1.6; }
+    .work .photo.contain img { object-fit: contain; background: #fff; }
+    .thumb-text {
+      width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, var(--blue), var(--sky)); color: #fff; text-align: center; padding: 1rem;
+      font-weight: 700; letter-spacing: 0.1em; line-height: 1.5;
+    }
+    .thumb-text .big { font-family: var(--en); font-weight: 900; font-size: 1.7rem; letter-spacing: 0.08em; }
+    .thumb-text.navy { background: linear-gradient(135deg, var(--navy), var(--blue)); }
+    .work-body { padding: 1.1rem 0.2rem 0; }
+    .work-cat { font-family: var(--en); font-size: 0.72rem; color: var(--sky); letter-spacing: 0.2em; font-weight: 700; }
+    .work h3 { font-size: 1.08rem; color: var(--navy); margin: 0.2rem 0 0.4rem; line-height: 1.6; }
     .work p { font-size: 0.9rem; color: #555; }
-    .work a.more { display: inline-block; margin-top: 0.6rem; font-size: 0.88rem; font-weight: 700; text-decoration: none; }
-    .work a.more:hover { text-decoration: underline; }
+    .work .more { display: inline-block; margin-top: 0.5rem; font-size: 0.85rem; font-weight: 700; color: var(--blue); }
 
     /* Episode */
     .episode {
-      background: linear-gradient(rgba(90,47,43,0.88), rgba(90,47,43,0.88)),
-                  linear-gradient(135deg, var(--rose), var(--brown));
-      /* 写真を使う場合：linear-gradient(rgba(90,47,43,.85),rgba(90,47,43,.85)), url(images/episode.jpg) center/cover */
+      background:
+        linear-gradient(rgba(12,35,64,0.88), rgba(12,35,64,0.88)),
+        url(images/sports-staff.jpg) center 30% / cover;
       color: #fff;
     }
     .episode .lead-text { color: #fff; }
     .episode p + p { margin-top: 1.2rem; }
-    .episode-body { max-width: 760px; }
+    .episode-body { max-width: 780px; }
+    .episode .marker { background: linear-gradient(transparent 62%, rgba(47,138,224,0.55) 62%); }
+    .episode h3 { font-size: 1.1rem; color: var(--pale); margin: 2.6rem 0 0.8rem; letter-spacing: 0.1em; }
 
-    /* News */
-    .news-list li { border-bottom: 1px solid #e6e6e6; }
-    .news-list li:first-child { border-top: 1px solid #e6e6e6; }
-    .news-list a {
-      display: grid; grid-template-columns: 120px 110px 1fr; gap: 1rem; align-items: center;
-      padding: 1.3rem 0.5rem; text-decoration: none; color: var(--text); transition: background .2s;
+    /* Media / News */
+    .link-list li { border-bottom: 1px solid #e3e8ef; }
+    .link-list li:first-child { border-top: 1px solid #e3e8ef; }
+    .link-list a {
+      display: grid; grid-template-columns: 120px 150px 1fr; gap: 1rem; align-items: center;
+      padding: 1.25rem 0.5rem; text-decoration: none; color: var(--text); transition: background .2s;
     }
-    .news-list a:hover { background: var(--gray); }
-    .news-list time { font-family: var(--en); color: var(--muted); letter-spacing: 0.1em; }
-    .news-list .cat { font-size: 0.75rem; text-align: center; background: var(--pink); color: var(--brown); padding: 0.1rem 0; }
+    .link-list a:hover { background: var(--gray); }
+    .link-list time { font-family: var(--en); color: var(--muted); letter-spacing: 0.1em; }
+    .link-list .cat { font-size: 0.75rem; text-align: center; background: var(--pale); color: var(--navy); padding: 0.1rem 0.4rem; line-height: 1.8; }
+    .link-list .ttl::after { content: " ↗"; color: var(--sky); }
 
     /* SNS */
     .sns-btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
     .sns-btns a {
       display: flex; align-items: center; justify-content: center; gap: 0.7rem;
-      border: 1px solid var(--red); color: var(--red); text-decoration: none;
-      padding: 1rem; font-family: var(--en); font-weight: 700; letter-spacing: 0.15em;
-      transition: background .2s, color .2s, border-color .2s;
+      border: 1px solid var(--blue); color: var(--blue); text-decoration: none; background: #fff;
+      padding: 1rem; font-family: var(--en); font-weight: 700; letter-spacing: 0.12em; line-height: 1.4;
+      transition: background .2s, color .2s;
     }
-    .sns-btns a:hover { background: var(--rose); border-color: var(--rose); color: #fff; }
-    .sns-btns svg { width: 20px; height: 20px; fill: currentColor; }
+    .sns-btns a:hover { background: var(--blue); color: #fff; }
+    .sns-btns svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
+    .sns-btns small { display: block; font-weight: 400; font-size: 0.75rem; letter-spacing: 0.05em; }
 
     /* Contact */
     .contact { text-align: center; }
     .contact p { margin-bottom: 2.2rem; }
     .btn-big {
-      display: inline-block; min-width: 320px; padding: 1.2rem 2rem;
-      background: var(--red); color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.15em;
-      border: 1px solid var(--red); transition: background .25s, color .25s;
+      display: inline-block; min-width: 340px; padding: 1.2rem 2rem;
+      background: var(--blue); color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.15em;
+      border: 1px solid var(--blue); transition: background .25s, color .25s;
     }
-    .btn-big:hover { background: #fff; color: var(--red); }
+    .btn-big:hover { background: #fff; color: var(--blue); }
+    .company-info { margin-top: 2.2rem; font-size: 0.88rem; color: var(--muted); line-height: 1.9; }
 
-    /* Footer */
-    footer { background: var(--gray); padding: 3.5rem 1.5rem 2rem; text-align: center; }
-    footer .logo { display: inline-block; margin-bottom: 1.2rem; }
+    footer { background: var(--navy); color: #c9d6e6; padding: 3.5rem 1.5rem 2rem; text-align: center; }
+    footer .logo { display: inline-block; margin-bottom: 1.2rem; color: #fff; }
+    footer .logo small { color: #9fb3cc; }
     footer nav { justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
-    footer .copy { font-family: var(--en); font-size: 0.8rem; color: var(--muted); }
+    footer nav a { color: #c9d6e6; }
+    footer .copy { font-family: var(--en); font-size: 0.8rem; }
 
     .to-top {
       position: fixed; right: 1.2rem; bottom: 1.2rem; width: 52px; height: 52px; border: none;
-      background: var(--brown); color: #fff; font-family: var(--en); font-size: 0.65rem; font-weight: 700;
+      background: var(--sky); color: #fff; font-family: var(--en); font-size: 0.62rem; font-weight: 700;
       letter-spacing: 0.1em; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s;
     }
     .to-top.show { opacity: 1; pointer-events: auto; }
@@ -241,11 +259,11 @@
     .reveal.visible { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .reveal, .fade-left { opacity: 1; transform: none; transition: none; animation: none; }
+      .reveal, .fade-left, .fade-up { opacity: 1; transform: none; transition: none; animation: none; }
     }
 
     /* ===== Responsive ===== */
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       header { padding: 0.7rem 1.2rem; }
       .menu-btn { display: block; }
       .header-right nav {
@@ -253,37 +271,41 @@
         flex-direction: column; gap: 0; max-height: 0; overflow: hidden; transition: max-height .35s;
         box-shadow: 0 8px 16px rgba(0,0,0,0.06);
       }
-      .header-right nav.open { max-height: 500px; }
+      .header-right nav.open { max-height: 600px; }
       .header-right nav a { padding: 1rem 1.5rem; border-top: 1px solid var(--gray); }
       .header-right .btn-contact { display: none; }
+      .mv { grid-template-columns: 1fr; padding: 3rem 1.5rem 5rem; gap: 2.5rem; }
+      .mv-photo { width: min(300px, 80%); order: -1; }
       section { padding: 4.5rem 1.2rem; }
       .title .main { font-size: 2rem; }
       .two-col, .service, .profile-head { grid-template-columns: 1fr; gap: 2rem; }
+      .two-col .photo { max-width: 420px; }
       .service:nth-of-type(even) .photo { order: 0; }
-      .profile-head .photo { max-width: 260px; }
+      .profile-head .photo { max-width: 220px; }
       .vmp { grid-template-columns: 1fr; }
       .data-table th, .data-table td { display: block; width: 100%; }
-      .news-list a { grid-template-columns: 1fr; gap: 0.3rem; }
-      .news-list .cat { width: 100px; }
+      .link-list a { grid-template-columns: 1fr; gap: 0.3rem; }
+      .link-list .cat { justify-self: start; }
       .btn-big { min-width: 0; width: 100%; }
+      .catch p br { display: none; }
+      .lead-text { font-size: 1.12rem; }
+      .message + .photo { display: none; } /* スマホでは同じ写真が続くので省略 */
     }
   </style>
 </head>
 <body>
-  <!-- ======================================================
-       【 】で囲まれた部分をご自身の情報に書き換えてください
-       写真は class="photo" の中の文字を <img src="images/xxx.jpg" alt="..."> に置き換え
-       ====================================================== -->
 
   <header>
-    <a href="#top" class="logo"><small>【肩書き】</small><strong>【名前】</strong></a>
+    <a href="#top" class="logo"><small>株式会社ファインシステム 取締役COO</small><strong>山内 祐司</strong></a>
     <div class="header-right">
       <nav>
         <a href="#message">MESSAGE</a>
         <a href="#profile">PROFILE</a>
+        <a href="#mission">MISSION</a>
         <a href="#service">SERVICE</a>
         <a href="#works">WORKS</a>
-        <a href="#news">NEWS</a>
+        <a href="#episode">EPISODE</a>
+        <a href="#media">MEDIA</a>
       </nav>
       <a href="#contact" class="btn-contact">お問い合わせ</a>
       <button class="menu-btn" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
@@ -293,11 +315,12 @@
   <!-- ===== メインビジュアル ===== -->
   <div class="mv" id="top">
     <div class="catch fade-left">
-      <p class="en">WELCOME TO MY PROFILE</p>
-      <h1>【キャッチコピー<br>2行くらいで】</h1>
-      <p>【サブコピー：どんな人で、何ができるかを一文で。】</p>
-      <p class="name"><small>【NAME IN ENGLISH】</small>【名前】</p>
+      <p class="en">IT MAKES YOU HAPPY!</p>
+      <h1><span class="nw">IT <span class="x">×</span> Designの</span><span class="nw">チカラで、</span><br><span class="nw">幸せにして、</span><span class="nw">幸せになる。</span></h1>
+      <p>兵庫県加古川市から、システム開発・Webデザイン・<br>スポーツイベントの現場まで。<br>縁ある人たちの「お役に立つ」ことを続けています。</p>
+      <p class="name"><small>株式会社ファインシステム 取締役COO</small>山内 祐司<span class="roman">YUJI YAMAUCHI</span></p>
     </div>
+    <div class="mv-photo fade-up"><img src="images/profile.jpg" alt="山内祐司の写真"></div>
   </div>
 
   <!-- ===== MESSAGE ===== -->
@@ -306,12 +329,13 @@
       <div class="title reveal"><span class="main">MESSAGE</span><span class="sub">ご挨拶</span></div>
       <div class="two-col">
         <div class="message reveal">
-          <p class="lead-text">【メッセージの見出し<br>一番伝えたいひとこと】</p>
-          <p>【ご挨拶本文 1段落目：はじめまして。〇〇をしている【名前】です。…】</p>
-          <p>【ご挨拶本文 2段落目：大切にしていること、<span class="marker">強調したい言葉</span>など。】</p>
-          <p class="sign">【名前】</p>
+          <p class="lead-text">人生の目的は「幸せになる」こと。<br>会社の目的は、縁ある人たちを<br>「幸せにする」こと。</p>
+          <p>そのために行うことは、「お役に立つ（貢献する）」こと。そしてそれらは、私たちが得意とする <span class="marker">IT×Designのチカラ</span>を駆使することで実現する──。これが、私とファインシステムの軸です。</p>
+          <p>誰にとっても一度しかない人生。何のために、誰のために成功し、幸せを手に入れたいのか。その軸をしっかりと固め、日々の忙しさに翻弄されて大切なものを見失わないように。</p>
+          <p>関わる人たちの幸せなくして、私たちが目指す幸せもありえません。お客様の期待を超えて、満足を感動へと導けるよう、<span class="marker">「みんなでつくる、みんなの会社」</span>の一員として、これからも新たな挑戦を続けてまいります。</p>
+          <p class="sign"><small>株式会社ファインシステム 取締役COO</small>山内 祐司</p>
         </div>
-        <div class="photo reveal">PHOTO</div>
+        <div class="photo reveal"><img src="images/profile.jpg" alt="山内祐司の写真"></div>
       </div>
     </div>
   </section>
@@ -321,36 +345,56 @@
     <div class="inner">
       <div class="title reveal"><span class="main">PROFILE</span><span class="sub">プロフィール</span></div>
       <div class="profile-head reveal">
-        <div class="photo">PHOTO</div>
+        <div class="photo"><img src="images/profile.jpg" alt="山内祐司の写真"></div>
         <div>
-          <p class="profile-name"><small>【NAME IN ENGLISH】</small>【名前】</p>
-          <p class="profile-role">【肩書き・所属】</p>
-          <p>【略歴：出身、これまでの歩み、今の活動などを3〜4文で。】</p>
+          <p class="profile-name"><small>YUJI YAMAUCHI</small>山内 祐司</p>
+          <p class="profile-role">株式会社ファインシステム 取締役COO（最高執行責任者）</p>
+          <p>兵庫県出身。1997年、ファインシステム初の新卒社員として入社。以来「ファイン一筋」で、営業・プログラマー／SE・デザイナー・サポート・イベントディレクターと現場のあらゆる仕事を経験。先代社長の急逝を受けて代表取締役社長として事業を承継し、その後のM&Aを経て、現在は取締役COOとして経営の執行を担っています。</p>
         </div>
       </div>
       <table class="data-table reveal">
-        <tr><th>経歴</th><td><ul>
-          <li>【20XX年　〇〇大学 卒業】</li>
-          <li>【20XX年　株式会社〇〇 入社】</li>
-          <li>【20XX年〜現在　〇〇として活動】</li>
+        <tr><th>経歴</th><td><ul class="career">
+          <li><span>1997年</span>株式会社ファインシステムに新卒第1号として入社</li>
+          <li><span>&nbsp;</span>主任 → 部長 → 取締役専務を歴任</li>
+          <li><span>&nbsp;</span>先代社長の逝去を受け、代表取締役社長に就任（事業承継）</li>
+          <li><span>現在</span>パワーエッジ社とのM&Aを経て、取締役COOに就任</li>
         </ul></td></tr>
-        <tr><th>スキル</th><td><ul>
-          <li>【例：HTML / CSS / JavaScript】</li>
-          <li>【例：Webデザイン（Figma）】</li>
+        <tr><th>経験職種</th><td>営業／プログラマー・SE／デザイナー／サポート／イベントディレクター</td></tr>
+        <tr><th>主な活動</th><td><ul>
+          <li>兵庫県中小企業家同友会（東播支部）</li>
+          <li>ワクセル コラボレーター</li>
         </ul></td></tr>
-        <tr><th>資格</th><td><ul><li>【資格名】</li></ul></td></tr>
-        <tr><th>趣味</th><td>【例：カメラ、旅行】</td></tr>
+        <tr><th>座右の銘</th><td>すべては自分次第</td></tr>
+        <tr><th>特技</th><td>あらゆることを愉しめる</td></tr>
+        <tr><th>今はまっていること</th><td>常に仕事がオモシロイ</td></tr>
+        <tr><th>好きな映画</th><td>超時空要塞マクロス 愛・おぼえていますか／グリーンマイル</td></tr>
+        <tr><th>大切にしていること</th><td><ul>
+          <li>大切なのは「命」</li>
+          <li>感謝・信念・勇気をもって、自分らしく生きる</li>
+          <li>自分がされて嫌なことは、極力他人にはしないように努める</li>
+        </ul></td></tr>
       </table>
     </div>
   </section>
 
-  <!-- ===== VISION / MISSION / VALUE ===== -->
-  <section>
+  <!-- ===== MISSION / VISION / VALUE ===== -->
+  <section id="mission">
     <div class="inner">
+      <div class="mission-top reveal">
+        <p class="en">MISSION</p>
+        <p>IT × Design のチカラで、<br>幸せにして、幸せになる</p>
+      </div>
       <div class="vmp">
-        <div class="reveal"><span class="en">VISION</span><span class="ja">目指す姿</span><p>【目指している将来像を一文で】</p></div>
-        <div class="reveal"><span class="en">MISSION</span><span class="ja">役割</span><p>【自分が果たしたい役割を一文で】</p></div>
-        <div class="reveal"><span class="en">VALUE</span><span class="ja">大切にすること</span><p>【大切にしている価値観を一文で】</p></div>
+        <div class="reveal"><span class="en">VISION</span><span class="ja">目指す姿</span>
+          <p>「より良い人間関係」と「高業績」。その両輪を実現し続ける「すばらしいしくみ」を創り、地球・人類を元気に導ける成長企業を目指す。</p>
+          <p class="note">※FINE（すばらしい）SYSTEM（しくみ）</p>
+        </div>
+        <div class="reveal"><span class="en">VALUE</span><span class="ja">大切にすること</span>
+          <ul><li>すべては自分次第</li><li>思いやりを大切に</li><li>ポジティブに考えて、行動する</li></ul>
+        </div>
+        <div class="reveal"><span class="en">STYLE</span><span class="ja">経営で大切にすること</span>
+          <p>言っていることと、やっていることが一致しているか。理想を簡単にはあきらめず、失敗から学び、次に活かすこと。</p>
+        </div>
       </div>
     </div>
   </section>
@@ -360,21 +404,30 @@
     <div class="inner">
       <div class="title reveal"><span class="main">SERVICE</span><span class="sub">できること</span></div>
       <div class="service reveal">
-        <div class="photo">PHOTO</div>
+        <div class="photo contain"><img src="images/irebakun.png" alt="歯科技工所向けソフト いればくん"></div>
         <div>
           <p class="num">01</p>
-          <h3>【できること1：例 Webサイト制作】</h3>
-          <p>【説明：どんな依頼に、どう応えられるか。】</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">【技術】</span></div>
+          <h3><small>IT</small>システム開発・IT事業</h3>
+          <p>システム開発と運用保守、SESによる開発支援、パッケージソフトの販売・サポート。創業の原点である歯科技工所向け販売管理ソフト「いればくん」は、全国の技工所で使われています。</p>
+          <div class="tags"><span class="tag">システム開発</span><span class="tag">運用保守</span><span class="tag">歯科技工業界</span><span class="tag">ヘルプデスク</span></div>
         </div>
       </div>
       <div class="service reveal">
-        <div class="photo">PHOTO</div>
+        <div class="photo"><img src="images/design.jpg" alt="デザイン事業のイメージ"></div>
         <div>
           <p class="num">02</p>
-          <h3>【できること2：例 業務改善・ツール開発】</h3>
-          <p>【説明：どんな依頼に、どう応えられるか。】</p>
-          <div class="tags"><span class="tag">JavaScript</span><span class="tag">【技術】</span></div>
+          <h3><small>DESIGN</small>デザイン事業</h3>
+          <p>企業価値を高めるコーポレートブランディングサイトを中心に、DTP、動画制作、SNS・広告運用まで。「強みを尖らせ、魅せるデザイン」でクオリティに特化し、紹介を中心にご依頼をいただいています。</p>
+          <div class="tags"><span class="tag">ホームページ制作</span><span class="tag">DTP</span><span class="tag">動画制作</span><span class="tag">SNS・広告運用</span></div>
+        </div>
+      </div>
+      <div class="service reveal">
+        <div class="photo"><img src="images/sports-timing.jpg" alt="スポーツイベントのタイム計測機器"></div>
+        <div>
+          <p class="num">03</p>
+          <h3><small>SPORTS EVENT</small>スポーツイベント事業</h3>
+          <p>全国の市民マラソンの自動タイム計測、国体・インターハイでの得点集計をはじめ、ボート・カヌー・アーチェリー・馬術などの計測・集計、大会運営・事務局代行まで。自社主催のイベントも手がけています。</p>
+          <div class="tags"><span class="tag">タイム計測</span><span class="tag">得点集計</span><span class="tag">大会運営</span><span class="tag">オンラインスポーツ</span></div>
         </div>
       </div>
     </div>
@@ -383,59 +436,89 @@
   <!-- ===== WORKS ===== -->
   <section id="works">
     <div class="inner">
-      <div class="title reveal"><span class="main">WORKS</span><span class="sub">制作実績</span></div>
+      <div class="title reveal"><span class="main">WORKS</span><span class="sub">主な実績</span></div>
       <div class="works-grid">
-        <article class="work reveal">
-          <div class="photo">PHOTO</div>
+        <a class="work reveal" href="https://homepage-bravo.com/" target="_blank" rel="noopener">
+          <div class="photo"><div class="thumb-text"><span class="big">BRAVO</span>コーポレートブランディングサイト</div></div>
           <div class="work-body">
-            <p class="work-cat">WEBSITE</p>
-            <h3>【作品名】</h3>
-            <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
-            <a class="more" href="#">詳しく見る &rarr;</a>
+            <p class="work-cat">DESIGN</p>
+            <h3>コーポレートブランディングサイト事業</h3>
+            <p>企業の価値を高めるブランディングサイトの企画・制作事業を立ち上げ、推進。</p>
+            <span class="more">サイトを見る</span>
           </div>
-        </article>
-        <article class="work reveal">
-          <div class="photo">PHOTO</div>
+        </a>
+        <a class="work reveal" href="https://www.sports-event.net/" target="_blank" rel="noopener">
+          <div class="photo"><img src="images/sports-staff.jpg" alt="スポーツイベント事業部のスタッフ"></div>
           <div class="work-body">
-            <p class="work-cat">APPLICATION</p>
-            <h3>【作品名】</h3>
-            <p>【概要：何を、誰のために、どんな工夫をして作ったか。】</p>
-            <a class="more" href="#">詳しく見る &rarr;</a>
+            <p class="work-cat">SPORTS EVENT</p>
+            <h3>スポーツイベント 計測・集計・運営</h3>
+            <p>全国の市民マラソンの自動タイム計測、国体・インターハイの得点集計など、各種大会の企画・支援・運営。</p>
+            <span class="more">サイトを見る</span>
           </div>
-        </article>
-        <article class="work reveal">
-          <div class="photo">PHOTO</div>
+        </a>
+        <a class="work reveal" href="https://genpei-r.com/" target="_blank" rel="noopener">
+          <div class="photo"><div class="thumb-text navy"><span class="big">GENPEI</span>屋島GENPEIリレーマラソン</div></div>
           <div class="work-body">
-            <p class="work-cat">WEBSITE</p>
-            <h3>このプロフィールサイト</h3>
-            <p>HTML / CSS / JavaScript の1ファイルで制作し、GitHub Pages で公開しています。</p>
-            <a class="more" href="https://github.com/yamauchi-pc/test-homepage">GitHub &rarr;</a>
+            <p class="work-cat">EVENT</p>
+            <h3>屋島GENPEIリレーマラソン</h3>
+            <p>自社主催のリレーマラソン大会の企画・開催。</p>
+            <span class="more">サイトを見る</span>
           </div>
-        </article>
+        </a>
+        <a class="work reveal" href="https://ks-5.com/" target="_blank" rel="noopener">
+          <div class="photo"><div class="thumb-text"><span class="big">SoCKS 5</span>本気のムカデ競走</div></div>
+          <div class="work-body">
+            <p class="work-cat">EVENT</p>
+            <h3>KAKOGAWA SoCKS 5 本気のムカデ競走</h3>
+            <p>地元・加古川で開催する、チームで挑むムカデ競走イベントの主催。</p>
+            <span class="more">サイトを見る</span>
+          </div>
+        </a>
+        <a class="work reveal" href="https://archive.online-marathon.net/" target="_blank" rel="noopener">
+          <div class="photo"><img src="images/online-sports.jpg" alt="オンラインスポーツで健康経営×SDGs"></div>
+          <div class="work-body">
+            <p class="work-cat">ONLINE SPORTS</p>
+            <h3>オンラインスポーツ事業</h3>
+            <p>コロナ禍で生まれた、集まらずに参加できるオンラインマラソン。現在は健康経営×SDGsの推進や商品PRにも活用。</p>
+            <span class="more">サイトを見る</span>
+          </div>
+        </a>
+        <a class="work reveal" href="https://gikou.fine-system.co.jp/" target="_blank" rel="noopener">
+          <div class="photo contain"><img src="images/irebakun.png" alt="いればくん"></div>
+          <div class="work-body">
+            <p class="work-cat">IT</p>
+            <h3>歯科技工業界の課題解決事業「いればくん」</h3>
+            <p>歯科技工所向け販売管理ソフト。全国の技工所の業務効率化を支えています。</p>
+            <span class="more">サイトを見る</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- ===== EPISODE ===== -->
-  <section class="episode">
+  <section id="episode" class="episode">
     <div class="inner">
-      <div class="title white reveal"><span class="main">EPISODE</span><span class="sub">私の原点</span></div>
+      <div class="title white reveal"><span class="main">EPISODE</span><span class="sub">転機となった出来事</span></div>
       <div class="episode-body reveal">
-        <p class="lead-text">【エピソードの見出し：転機になった出来事】</p>
-        <p>【本文：今の仕事や考え方につながった経験、きっかけ、そこから学んだことなど。】</p>
-        <p>【本文：その経験が、今の活動にどう生きているか。】</p>
+        <p class="lead-text">「第二の父」から託された会社を、<br>みんなを幸せに導く会社へ。</p>
+        <p>新卒で入社して以来、尊敬し、その期待に応えたいと思い続けてきた先代社長が、ある日突然この世を去りました。大きな不安と恐れの中で、それでも自分の人生を振り返ると、目の前の期待に一生懸命応えようとしてきた人生だったと気づきました。</p>
+        <p>お世話になった先代のご家族や、苦楽を共にしてきた仲間を悲しませたくない。期待を裏切りたくない。そして、できるなら幸せに導きたい──。そう思えたとき、事業を引き継ぐ決意が固まりました。社長就任から半年後に掲げた <span class="marker">MISSION「IT×Designのチカラで、幸せにして、幸せになる」</span>は、それ以来変わっていません。</p>
+        <h3>ピンチをチャンスに</h3>
+        <p>コロナ禍では、全国のマラソン大会が相次いで中止となり、柱の一つであるスポーツイベント事業が大きな打撃を受けました。そこから生まれたのが、GPSウォッチやアプリで各自が記録を計測・投稿し、集まらずにランキングを競える「オンラインスポーツ」。リアルな大会が戻った今も、健康経営やSDGsを推進する新たなサービスとして活躍しています。</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== NEWS ===== -->
-  <section id="news">
+  <!-- ===== MEDIA ===== -->
+  <section id="media">
     <div class="inner">
-      <div class="title reveal"><span class="main">NEWS</span><span class="sub">お知らせ</span></div>
-      <ul class="news-list reveal">
-        <li><a href="#"><time datetime="2026-12-04">2026.12.04</time><span class="cat">お知らせ</span><span>プロフィールサイトを公開しました</span></a></li>
-        <li><a href="#"><time>20XX.XX.XX</time><span class="cat">【カテゴリ】</span><span>【お知らせのタイトル】</span></a></li>
-        <li><a href="#"><time>20XX.XX.XX</time><span class="cat">【カテゴリ】</span><span>【お知らせのタイトル】</span></a></li>
+      <div class="title reveal"><span class="main">MEDIA</span><span class="sub">掲載記事</span></div>
+      <ul class="link-list reveal">
+        <li><a href="https://www.president-times.com/recruit/detail/1431" target="_blank" rel="noopener"><time>INTERVIEW</time><span class="cat">社長タイムズ</span><span class="ttl">IT×デザインの力で幸せにして幸せになる</span></a></li>
+        <li><a href="https://waccel.com/collaborator/yamauchi-yuji/" target="_blank" rel="noopener"><time>PROFILE</time><span class="cat">ワクセル</span><span class="ttl">コラボレーター紹介 山内 祐司</span></a></li>
+        <li><a href="https://www.hyogo.doyu.jp/member/visit/2018/201810251131/" target="_blank" rel="noopener"><time>2018</time><span class="cat">兵庫県中小企業家同友会</span><span class="ttl">会員企業訪問「人を生かし活躍させる経営」</span></a></li>
+        <li><a href="https://fine-system.co.jp/company/message/" target="_blank" rel="noopener"><time>MESSAGE</time><span class="cat">ファインシステム</span><span class="ttl">COOメッセージ</span></a></li>
       </ul>
     </div>
   </section>
@@ -445,13 +528,17 @@
     <div class="inner">
       <div class="title reveal"><span class="main">OFFICIAL SNS</span></div>
       <div class="sns-btns reveal">
-        <a href="https://github.com/yamauchi-pc">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
-          GITHUB
+        <a href="https://www.facebook.com/yuji.yamauchi.fine" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"/></svg>
+          <span>FACEBOOK<small>yuji.yamauchi.fine</small></span>
         </a>
-        <a href="#">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-7.2 8.2L23.3 22h-6.6l-5.2-6.8L5.5 22H2.4l7.7-8.8L2 2h6.8l4.7 6.2L18.9 2Zm-1.2 18h1.8L7.4 3.9H5.5L17.7 20Z"/></svg>
-          【X】
+        <a href="https://www.instagram.com/yuji.yamauchi.fine/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.12-1.38 5.86 5.86 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.12A5.86 5.86 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>
+          <span>INSTAGRAM<small>yuji.yamauchi.fine</small></span>
+        </a>
+        <a href="https://www.facebook.com/finesystem/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"/></svg>
+          <span>FINE SYSTEM<small>会社公式 Facebook</small></span>
         </a>
       </div>
     </div>
@@ -461,22 +548,25 @@
   <section id="contact" class="contact">
     <div class="inner">
       <div class="title center reveal"><span class="main">CONTACT</span><span class="sub">お問い合わせ</span></div>
-      <p class="reveal">お仕事のご相談・ご質問など、お気軽にご連絡ください。</p>
-      <a class="btn-big reveal" href="mailto:info@example.com">メールでお問い合わせ</a>
+      <p class="reveal">システム開発・ホームページ制作・スポーツイベントのご相談など、<br>お気軽にお問い合わせください。</p>
+      <a class="btn-big reveal" href="https://fine-system.co.jp/contact/" target="_blank" rel="noopener">お問い合わせフォームへ</a>
+      <p class="company-info reveal">株式会社ファインシステム<br>〒675-0063 兵庫県加古川市加古川町平野185-1<br><a href="https://fine-system.co.jp/" target="_blank" rel="noopener">https://fine-system.co.jp/</a></p>
     </div>
   </section>
 
   <footer>
-    <a href="#top" class="logo"><small>【肩書き】</small><strong>【名前】</strong></a>
+    <a href="#top" class="logo"><small>株式会社ファインシステム 取締役COO</small><strong>山内 祐司</strong></a>
     <nav>
       <a href="#message">MESSAGE</a>
       <a href="#profile">PROFILE</a>
+      <a href="#mission">MISSION</a>
       <a href="#service">SERVICE</a>
       <a href="#works">WORKS</a>
-      <a href="#news">NEWS</a>
+      <a href="#episode">EPISODE</a>
+      <a href="#media">MEDIA</a>
       <a href="#contact">CONTACT</a>
     </nav>
-    <p class="copy">&copy; <span id="year">2026</span> 【NAME】</p>
+    <p class="copy">&copy; <span id="year">2026</span> YUJI YAMAUCHI</p>
   </footer>
 
   <button class="to-top" aria-label="ページの先頭へ戻る">PAGE<br>TOP</button>
