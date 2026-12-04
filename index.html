@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テストホームページ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      color: #2b2b2b;
+      background: #f7f5f0;
+      line-height: 1.8;
+    }
+    header {
+      background: #1f3a5f;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 1.3rem; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem;
+      background: linear-gradient(135deg, #1f3a5f, #3d6a9e);
+      color: #fff;
+    }
+    .hero h2 { font-size: 2rem; margin-bottom: 1rem; }
+    .hero button {
+      margin-top: 1.5rem;
+      padding: 0.7rem 2rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 4px;
+      background: #f2b134;
+      color: #1f3a5f;
+      cursor: pointer;
+    }
+    section { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+    section h3 {
+      font-size: 1.4rem;
+      border-left: 5px solid #f2b134;
+      padding-left: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .card h4 { margin-bottom: 0.5rem; color: #1f3a5f; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1f3a5f;
+      color: #cfd8e3;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>テストサイト</h1>
+    <nav>
+      <a href="#about">概要</a>
+      <a href="#services">サービス</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>ようこそ、テストホームページへ</h2>
+    <p>これは動作確認用のシンプルなサンプルページです。</p>
+    <button onclick="alert('ボタンが押されました！')">クリックしてみる</button>
+  </div>
+
+  <section id="about">
+    <h3>概要</h3>
+    <p>このページは HTML と CSS だけで作られた1ファイル構成のホームページです。ブラウザでファイルを開くだけで表示できます。</p>
+  </section>
+
+  <section id="services">
+    <h3>サービス</h3>
+    <div class="cards">
+      <div class="card"><h4>サービスA</h4><p>サービスAの説明文がここに入ります。</p></div>
+      <div class="card"><h4>サービスB</h4><p>サービスBの説明文がここに入ります。</p></div>
+      <div class="card"><h4>サービスC</h4><p>サービスCの説明文がここに入ります。</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>お問い合わせ</h3>
+    <p>メール：info@example.com</p>
+  </section>
+
+  <footer>&copy; 2026 テストサイト</footer>
+</body>
+</html>
